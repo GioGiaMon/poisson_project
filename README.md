@@ -18,27 +18,27 @@ The notebook covers:
 
 We aim to solve the 1D Poisson equation:
 
-\[
+$$
 -u''(x) = f(x), \quad x \in (0, L)
-\]
+$$
 
 with **Dirichlet boundary conditions**:
 
-\[
+$$
 u(0) = u(L) = 0
-\]
+$$
 
 and a source function:
 
-\[
+$$
 f(x) = \pi^2 \sin(\pi x)
-\]
+$$
 
 The exact analytical solution is:
 
-\[
+$$
 u(x) = \sin(\pi x)
-\]
+$$
 
 ---
 
@@ -54,9 +54,9 @@ u(x) = \sin(\pi x)
 
 - Central difference approximation for the second derivative is used:
 
-\[
+$$
 \frac{d^2 u}{dx^2} \approx \frac{u_{i-1} - 2 u_i + u_{i+1}}{h^2}
-\]
+$$
 
 - Matrix `A` and right-hand side vector `b` are constructed accordingly.
 
@@ -69,9 +69,9 @@ u(x) = \sin(\pi x)
 
 - Compute the **relative L2 error** between numerical and analytical solutions:
 
-\[
+$$
 \text{Relative L2 error} = \frac{\| u_\text{num} - u_\text{exact} \|_2}{\| u_\text{exact} \|_2}
-\]
+$$
 
 ### 5. Visualization
 

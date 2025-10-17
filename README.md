@@ -62,7 +62,7 @@ $$
 
 ### 3. Solving the Linear System
 
-- Solve \(A u_\text{int} = b\) using `numpy.linalg.solve`.
+- Solve $A u_\text{int} = b$ using `numpy.linalg.solve`.
 - Include boundary conditions to get the full solution `u`.
 
 ### 4. Error Analysis
@@ -70,7 +70,7 @@ $$
 - Compute the **relative L2 error** between numerical and analytical solutions:
 
 $$
-\text{Relative L2 error} = \frac{\| u_\text{num} - u_\text{exact} \|_2}{\| u_\text{exact} \|_2}
+\text{Relative L2 error} = \frac{\|\| u_\text{num} - u_\text{exact} \|\|_2}{\|\| u_\text{exact} \|\|_2}
 $$
 
 ### 5. Visualization
